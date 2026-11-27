@@ -4,21 +4,16 @@ import PageHero from "../components/layout/PageHero";
 import Reveal from "../components/ui/Reveal";
 import TbaPanel from "../components/ui/TbaPanel";
 import Gallery from "../components/ui/Gallery";
-import DriftWall from "../components/ui/DriftWall";
+import AerialShowcase from "../components/ui/AerialShowcase";
 import { covidIntro, covidActions, upcomingEvents } from "../data/media";
-import { galleryImages } from "../data/gallery";
-
-const driftWallItems = galleryImages.map((image) => ({
-  image: image.src,
-  title: image.caption,
-}));
+import { aerialHighlights, galleryImages } from "../data/gallery";
 
 export default function Media() {
   return (
     <>
       <SEO
         title="Media & Insights"
-        description="Golden Reef Mining news, our Covid-19 response, upcoming industry events, gallery, reports and the metals & mineral price index."
+        description="Golden Reef Mining news and media: aerial drone photography and a gallery of our operations, upcoming industry events, our Covid-19 response, and reports."
       />
 
       <PageHero
@@ -30,19 +25,37 @@ export default function Media() {
         imageIsFinal
       />
 
-      <section className="section">
+      <section className="section section--black aerial-section" id="aerial-highlights">
+        <div className="container">
+          <Reveal className="aerial-section__intro">
+            <div>
+              <p className="eyebrow">Aerial Highlights</p>
+              <h2>Our operations from above</h2>
+            </div>
+            <p className="lede">
+              Drone photography from September 2026: heap leach pads, lined ponds, the crushing
+              plant, workshops and the site camp. Use the arrows or thumbnails to browse, and select
+              the main image to view it fullscreen.
+            </p>
+          </Reveal>
+          <Reveal delay={80}>
+            <AerialShowcase images={aerialHighlights} label="Aerial highlights photo viewer" />
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="section" id="gallery">
         <div className="container">
           <Reveal className="content-block">
-            <p className="eyebrow">Covid-19 Response</p>
-            <h2>Our Actions</h2>
-            <p className="lede" style={{ marginBottom: "var(--space-sm)" }}>
-              {covidIntro}
+            <p className="eyebrow">Gallery</p>
+            <h2>On the ground</h2>
+            <p className="lede">
+              A closer look at our sites, from heap leach pad and plant construction to our team at
+              work in the field. Select any photo to view it larger.
             </p>
-            <ul>
-              {covidActions.map((action) => (
-                <li key={action}>{action}</li>
-              ))}
-            </ul>
+          </Reveal>
+          <Reveal delay={80}>
+            <Gallery images={galleryImages} />
           </Reveal>
         </div>
       </section>
@@ -64,35 +77,18 @@ export default function Media() {
       <section className="section">
         <div className="container">
           <Reveal className="content-block">
-            <p className="eyebrow">Gallery</p>
-            <h2>Our operations, in pictures</h2>
-            <p className="lede" style={{ marginBottom: "var(--space-lg)" }}>
-              A look at our sites — from heap leach pad and plant construction to our team at work
-              in the field. Click any image to view it larger.
+            <p className="eyebrow">Covid-19 Response</p>
+            <h2>Our Actions</h2>
+            <p className="lede" style={{ marginBottom: "var(--space-sm)" }}>
+              {covidIntro}
             </p>
-          </Reveal>
-          <Reveal delay={80}>
-            <Gallery images={galleryImages} />
+            <ul>
+              {covidActions.map((action) => (
+                <li key={action}>{action}</li>
+              ))}
+            </ul>
           </Reveal>
         </div>
-      </section>
-
-      <section className="section section--dark">
-        <div className="container">
-          <Reveal className="content-block">
-            <p className="eyebrow">Gallery — Preview</p>
-            <h2>Drift Wall</h2>
-            <p className="lede">
-              An animated take on the gallery above, drifting our site photography across a
-              tilted wall. Hover a tile to bring it forward.
-            </p>
-          </Reveal>
-        </div>
-        <Reveal delay={80}>
-          <div style={{ height: 600 }}>
-            <DriftWall items={driftWallItems} columns={5} tileWidth={200} tileHeight={132} />
-          </div>
-        </Reveal>
       </section>
 
       <section className="section section--dark">
@@ -118,7 +114,7 @@ export default function Media() {
           <Reveal>
             <h2>Media enquiries</h2>
             <p className="lede">For press and media enquiries, please reach out via our contact form.</p>
-            <Link to="/contact?interest=media" className="btn btn--primary">
+            <Link to="/contact/?interest=media" className="btn btn--primary">
               Make a Media Enquiry
             </Link>
           </Reveal>

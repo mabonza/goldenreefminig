@@ -1,4 +1,4 @@
-import { Outlet, useLocation } from "react-router-dom";
+import { Navigate, Outlet, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import Header from "./Header";
 import Footer from "./Footer";
@@ -16,6 +16,13 @@ export default function Layout() {
     }
     window.scrollTo({ top: 0, behavior: "auto" });
   }, [location.pathname, location.hash]);
+
+  // Page URLs end in "/" (e.g. /operations/): the host serves each page from a
+  // folder, and asking it for /operations makes nginx redirect to an http://
+  // address. Normalise any slash-less URL here so refreshes never hit that.
+  if (location.pathname !== "/" && !location.pathname.endsWith("/")) {
+    return <Navigate to={`${location.pathname}/${location.search}${location.hash}`} replace />;
+  }
 
   return (
     <>

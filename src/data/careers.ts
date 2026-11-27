@@ -42,7 +42,7 @@ export const careerSections: ContentSection[] = [
 ];
 
 export const graduateIntro =
-  "Our graduate programme provides a practical and fulfilling one-year paid work placement for " +
+  "Our learner ship programme provides a practical and fulfilling one-year paid work placement for " +
   "university graduates with a tertiary qualification, enabling them to work in one of the " +
   "following disciplines:";
 

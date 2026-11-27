@@ -3,7 +3,7 @@ import SEO from "../components/ui/SEO";
 import PageHero from "../components/layout/PageHero";
 import Reveal from "../components/ui/Reveal";
 import SectionNav from "../components/ui/SectionNav";
-import { ourBusinessParagraphs, vision, mission, values, ethics, whoWeAreSections } from "../data/whoWeAre";
+import { ourBusinessParagraphs, vision, mission, values, ethics, ethicsIntro, whoWeAreSections } from "../data/whoWeAre";
 import { leaders } from "../data/operations";
 
 const SECTION_NAV_ITEMS = [
@@ -34,9 +34,7 @@ export default function WhoWeAre() {
         imageIsFinal
       />
 
-      <div className="container">
-        <SectionNav items={SECTION_NAV_ITEMS} />
-      </div>
+      <SectionNav items={SECTION_NAV_ITEMS} />
 
       <section className="section section--tight" id="overview">
         <div className="container">
@@ -90,6 +88,7 @@ export default function WhoWeAre() {
           </Reveal>
           <Reveal delay={100}>
             <h2>Our Ethics</h2>
+            <p style={{ marginBottom: 0 }}>{ethicsIntro}</p>
             <ul>
               {ethics.map((item) => (
                 <li key={item}>{item}</li>
@@ -130,11 +129,12 @@ export default function WhoWeAre() {
             <p className="eyebrow">Leadership</p>
             <h2>A leadership bench with deep sector experience</h2>
             <p className="lede">
-              Our leadership bench spans engineering, geology, corporate affairs and finance,
-              headed by our Chief Executive Officer. Read the full profiles for {leaders[0].name}{" "}
-              and {leaders[1].name} on the Operations page.
+              Our leadership bench spans engineering, geology, metallurgy, human resources,
+              corporate affairs and finance, headed by our Chief Executive Officer. Read the
+              profiles of our directors, {leaders[0].name} and {leaders[1].name}, and of our
+              management team on the Operations page.
             </p>
-            <Link to="/operations#leadership" className="btn btn--primary">
+            <Link to="/operations/#leadership" className="btn btn--primary">
               Meet Our Leadership
             </Link>
           </Reveal>

@@ -1,21 +1,24 @@
 export const theOpportunityParagraphs: string[] = [
   "Zimbabwe's mining sector is highly diversified, with nearly 40 different minerals found " +
     "across the length and breadth of the mineral-rich southern African country. Since our " +
-    "establishment about 14 years ago, Golden Reef Mining's main focus areas have been gold and " +
+    "establishment in 2007, Golden Reef Mining's main focus areas have been gold and " +
     "chrome mining, based on the vast expertise we have in civil, structural, industrial and " +
     "mining engineering. We also have a proven track record in geology, metallurgy, business " +
     "administration and corporate affairs.",
-  "With regards to gold mining, we have invested in Ruia " +
-    "Gold Prospect near Mt Darwin and Felixburg Mine (or Welcome Mine) in Gutu, where we are " +
-    "still in the process of developing the mine. Despite subdued chrome prices, we have " +
-    "maintained our presence in the sub-sector through Shashi Mine, some 12km north-west of " +
-    "Bindura, as well as Nyangiti Vanadium in Lalapanzi. All these assets sit on good ore " +
-    "grades, and the human resource operating at these sites is phenomenal.",
+  "Golden Reef Mining owns 100% of four gold properties — Ruia, Phoebe, Shashi and Felixburg — " +
+    "in areas where favourable geological and structural settings exist to host large " +
+    "mineralised systems. Ruia Gold Prospect near Mt Darwin produces gold by heap leaching, and " +
+    "Felixburg Mine (or Welcome Mine) near Mvuma is carrying out underground development and a " +
+    "plant expansion. Shashi Gold Prospect, some 12km north of Bindura, is under exploration and " +
+    "mine development. Through our subsidiary Nyangiti Resources, we also own the Nyangiti " +
+    "polymetallic deposit in Mashonaland Central. All these assets sit on good ore grades, and " +
+    "the human resource operating at these sites is phenomenal.",
   "An opportunity still " +
     "exists for long-haul, institutional investors to participate through injecting capital to " +
     "the tune of US$50 million, to enable the business to ramp up production to about 150kg of " +
-    "gold per month. Alternatively, the directors are mulling listing these assets on the " +
-    "Victoria Falls Stock Exchange, where investors could buy into Golden Reef Mining.",
+    "gold per month. Our main objective is to seek a listing on the Victoria Falls Stock " +
+    "Exchange when the geopolitical environment improves, so that investors can buy into Golden " +
+    "Reef Mining.",
 ];
 
 export const theFuture =

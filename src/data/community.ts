@@ -20,7 +20,7 @@ export const csrSections: ContentSection[] = [
   {
     heading: "Guaranteeing the Good Health of Communities",
     body:
-      "As part of our CSR, we donated 125 litres of toilet sanitiser and dish wash to Tsakare " +
+      "As part of our CSR, we donated medical consumable to Tsakare Clinic " +
       "Clinic for its upkeep. This was well appreciated, since the general hygiene of the clinic " +
       "was very low due to unavailability of funds. We also donated a 5,000-litre tank so that " +
       "locals have safe and plentiful drinking and utility water when they visit the clinic.",

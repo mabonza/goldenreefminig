@@ -3,19 +3,36 @@ import SEO from "../components/ui/SEO";
 import PageHero from "../components/layout/PageHero";
 import Reveal from "../components/ui/Reveal";
 import PlaceholderImage from "../components/ui/PlaceholderImage";
-import { ourPurposeParagraphs, whereWeOperate, mines, leadershipIntro, leaders } from "../data/operations";
+import MineMedia from "../components/ui/MineMedia";
+import {
+  ourPurposeParagraphs,
+  whereWeOperate,
+  mines,
+  leadershipIntro,
+  leaders,
+  managementTeamIntro,
+  managementTeam,
+} from "../data/operations";
+
+const initials = (name: string) =>
+  name
+    .split(" ")
+    .map((part) => part[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
 
 export default function Operations() {
   return (
     <>
       <SEO
         title="Operations"
-        description="Where Golden Reef Mining operates: Ruia Gold Prospect, Shashi Mine, Felixburg (Welcome) Mine and Nyangiti Vanadium, plus our leadership team."
+        description="Where Golden Reef Mining operates: Ruia Gold Prospect, Shashi Gold Prospect, Felixburg (Welcome) Mine, Phoebe Gold Prospect and Nyangiti Vanadium, plus our directors and management team."
       />
 
       <PageHero
         eyebrow="What We Do"
-        title="Four operations, one purpose"
+        title="Five assets, one purpose"
         lede="Exploring for mineral resources and deploying human and financial resources for their sustainable extraction."
         imageReplaceWith="gallery/dump-truck-pit-mine.webp"
         imageAlt="Haul truck carrying ore along a dirt road through an open-pit mine, with excavators working in the distance"
@@ -43,25 +60,20 @@ export default function Operations() {
         <div className="container">
           <Reveal>
             <p className="eyebrow">Portfolio Overview</p>
-            <h2>Ruia Gold Prospect, Shashi, Felixburg &amp; Nyangiti</h2>
+            <h2>Ruia, Shashi, Felixburg, Phoebe &amp; Nyangiti</h2>
           </Reveal>
 
-          <div style={{ display: "grid", gap: "var(--space-xl)", marginTop: "var(--space-lg)" }}>
+          <div className="mine-list">
             {mines.map((mine, index) => (
               <Reveal key={mine.name} delay={(index % 2) * 100}>
                 <article className="card mine-card">
-                  <div className="card__media" style={{ height: "100%" }}>
-                    <PlaceholderImage
-                      replaceWith={mine.image}
-                      alt={`${mine.name} site photograph`}
-                      ratio="1 / 1"
-                      isFinal={mine.imageIsFinal}
-                      focalPoint={mine.focalPoint}
-                    />
+                  <div className="card__media">
+                    <MineMedia mine={mine} ratio="1 / 1" />
                   </div>
                   <div className="card__body">
                     <p className="card__eyebrow">
-                      {mine.commodity} &middot; {mine.status}
+                      {mine.commodity}
+                      {mine.status ? <> &middot; {mine.status}</> : null}
                     </p>
                     {mine.reportPath ? (
                       <h3>
@@ -72,7 +84,7 @@ export default function Operations() {
                     ) : (
                       <h3>{mine.name}</h3>
                     )}
-                    <p style={{ fontSize: "0.9rem", opacity: 0.75, marginBottom: "var(--space-sm)" }}>
+                    <p className="mine-card__location">
                       {mine.location}
                     </p>
                     {mine.descriptionParagraphs ? (
@@ -86,6 +98,15 @@ export default function Operations() {
                       ))
                     ) : (
                       <p style={{ margin: 0 }}>{mine.description}</p>
+                    )}
+                    {mine.reportPath && (
+                      <Link
+                        to={mine.reportPath}
+                        className="card__link"
+                        aria-label={`View the ${mine.name} project report`}
+                      >
+                        View project report
+                      </Link>
                     )}
                   </div>
                 </article>
@@ -102,10 +123,11 @@ export default function Operations() {
             <p className="lede">{leadershipIntro}</p>
           </Reveal>
 
-          <div className="grid grid--2" style={{ marginTop: "var(--space-lg)" }}>
+          <h3 className="team-heading">Directors</h3>
+          <div className="grid grid--2">
             {leaders.map((leader, index) => (
               <Reveal key={leader.name} delay={index * 100}>
-                <article className="card">
+                <article className="card leader-card">
                   <div className="card__media">
                     <PlaceholderImage
                       replaceWith={leader.image}
@@ -120,6 +142,30 @@ export default function Operations() {
                     <h3>{leader.name}</h3>
                     <p style={{ margin: 0 }}>{leader.bio}</p>
                   </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal className="team-intro">
+            <h3 className="team-heading">Management team</h3>
+            <p>{managementTeamIntro}</p>
+          </Reveal>
+          <div className="grid grid--3 team-grid">
+            {managementTeam.map((member, index) => (
+              <Reveal key={member.name} delay={(index % 3) * 80}>
+                <article className="card team-card">
+                  <div className="team-card__head">
+                    <span className="team-card__avatar" aria-hidden="true">
+                      {initials(member.name)}
+                    </span>
+                    <div>
+                      <p className="card__eyebrow">{member.base}</p>
+                      <h4 className="team-card__name">{member.name}</h4>
+                      <p className="team-card__role">{member.role}</p>
+                    </div>
+                  </div>
+                  <p className="team-card__bio">{member.bio}</p>
                 </article>
               </Reveal>
             ))}

@@ -9,7 +9,9 @@ export default function Header() {
   const location = useLocation();
   const moreRef = useRef<HTMLLIElement | null>(null);
 
-  const isMoreActive = MORE_NAV_ITEMS.some((item) => item.path === location.pathname);
+  // Compare paths without trailing slashes, so /media and /media/ count as the same page.
+  const trimSlash = (path: string) => path.replace(/\/+$/, "") || "/";
+  const isMoreActive = MORE_NAV_ITEMS.some((item) => trimSlash(item.path) === trimSlash(location.pathname));
 
   useEffect(() => {
     const onScroll = () => setIsSolid(window.scrollY > 24);
@@ -102,7 +104,7 @@ export default function Header() {
             </li>
           </ul>
           <div className="header-actions">
-            <NavLink to="/contact" className="btn btn--primary">
+            <NavLink to="/contact/" className="btn btn--primary">
               Contact
             </NavLink>
           </div>

@@ -122,7 +122,7 @@ export const minerals: MineralProfile[] = [
       "magnetite deposits associated with carbonatites (e.g. Guruve and Dorowa), banded iron " +
       "formations in Archaean greenstone belts (e.g. Kwekwe, Buhwa), and high-grade ore found at " +
       "Buchwa and Ripple Creek. Significant deposits also include Mwanesi, west of Chivhu, and " +
-      "Nyuni, near Masvingo.",
+      "Nyuni.",
   },
   {
     name: "Pegmatite Minerals",

@@ -7,13 +7,17 @@
   --brand-green: #39780d;
   --brand-green-dark: #1e5009;
   --brand-earth: #4a250b;
+  --brand-earth-light: #d4935a;
+  --brand-green-light: #8fc25a;
   --brand-stone: #f3f0e8;
   --brand-paper: #fbfaf7;
   --brand-white: #ffffff;
 
   /* Text + borders */
   --text-primary: #171713;
-  --text-muted: #68675f;
+  --text-muted: #5f5e57;
+  --shadow-card: 0 1px 2px rgba(9, 9, 9, 0.04), 0 8px 24px -12px rgba(9, 9, 9, 0.18);
+  --shadow-card-hover: 0 2px 4px rgba(9, 9, 9, 0.05), 0 18px 36px -16px rgba(9, 9, 9, 0.3);
   --border-subtle: rgba(23, 23, 19, 0.16);
   --border-subtle-on-dark: rgba(251, 250, 247, 0.18);
 
@@ -30,7 +34,7 @@
   /* Type scale (fluid) */
   --step-display: clamp(2.75rem, 2rem + 3vw, 5.25rem);
   --step-h1: clamp(2.25rem, 1.8rem + 2vw, 3.5rem);
-  --step-h2: clamp(1.75rem, 1.5rem + 1.2vw, 2.5rem);
+  --step-h2: clamp(1.75rem, 1.5rem + 1vw, 2.35rem);
   --step-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.65rem);
   --step-lede: clamp(1.1rem, 1rem + 0.4vw, 1.35rem);
   --step-body: 1rem;
@@ -42,16 +46,16 @@
   --space-xs: 0.75rem;
   --space-sm: 1rem;
   --space-md: 1.5rem;
-  --space-lg: 2.5rem;
-  --space-xl: 4rem;
-  --space-2xl: 6rem;
-  --space-3xl: 8rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: clamp(3rem, 2.25rem + 2.5vw, 4.5rem);
+  --space-3xl: clamp(4rem, 3rem + 3vw, 6rem);
 
   /* Layout */
   --content-max: 1280px;
   --radius-sm: 4px;
-  --radius-md: 10px;
-  --header-h: 84px;
+  --radius-md: 8px;
+  --header-h: 76px;
 
   /* Motion */
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);

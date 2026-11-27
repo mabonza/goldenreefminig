@@ -58,7 +58,7 @@ export default function Suppliers() {
               To register your interest as a supplier or to make an enquiry about our procurement
               process, get in touch and select "Suppliers" as your area of interest.
             </p>
-            <Link to="/contact?interest=suppliers" className="btn btn--primary">
+            <Link to="/contact/?interest=suppliers" className="btn btn--primary">
               Make a Supplier Enquiry
             </Link>
           </Reveal>

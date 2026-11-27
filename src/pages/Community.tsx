@@ -32,7 +32,7 @@ export default function Community() {
             ))}
             <p className="form-note">
               Community investment is separate from, but closely linked to, our formal{" "}
-              <Link to="/sustainability">ESG commitments</Link> on environmental and
+              <Link to="/sustainability/">ESG commitments</Link> on environmental and
               health &amp; safety compliance.
             </p>
           </Reveal>

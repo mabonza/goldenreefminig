@@ -43,12 +43,6 @@ export default function Investors() {
                 {paragraph}
               </p>
             ))}
-            <p className="form-note" style={{ color: "color-mix(in srgb, var(--brand-paper) 55%, transparent)" }}>
-              Content review note: the US$50 million capital figure, 150kg/month output target and
-              Victoria Falls Stock Exchange listing plans above are Golden Reef Mining's own
-              stated ambitions from company-supplied material, not independently verified or
-              confirmed as current. Reconfirm with the company before quoting externally.
-            </p>
           </Reveal>
           <Reveal delay={100} className="content-block">
             <p className="eyebrow">The Future</p>
@@ -57,7 +51,10 @@ export default function Investors() {
               <div className="investor-highlight__logo">
                 <img src="/images/victoria-falls-stock.png" alt="Victoria Falls Stock Exchange logo" />
               </div>
-              <p className="investor-highlight__text">Soon to be listed on the Victoria Falls Stock Exchange</p>
+              <p className="investor-highlight__text">
+                Seeking a listing on the Victoria Falls Stock Exchange when the geopolitical
+                environment improves
+              </p>
             </div>
           </Reveal>
         </div>
@@ -91,7 +88,7 @@ export default function Investors() {
                     capital raising, commodity prices and continued regulatory reform in Zimbabwe's
                     mining sector. Golden Reef Mining's approach to managing these risks responsibly is
                     set out in full on our{" "}
-                    <Link to="/sustainability">ESG</Link> page — covering legal compliance
+                    <Link to="/sustainability/">ESG</Link> page — covering legal compliance
                     with the Mines and Minerals Act, environmental compliance, and health &amp; safety
                     standards across all our operations.
                   </p>
@@ -111,7 +108,7 @@ export default function Investors() {
               Victoria Falls Stock Exchange listing plans, get in touch and select "Investment" as
               your area of interest.
             </p>
-            <Link to="/contact?interest=investment" className="btn btn--primary">
+            <Link to="/contact/?interest=investment" className="btn btn--primary">
               Make an Investor Enquiry
             </Link>
           </Reveal>

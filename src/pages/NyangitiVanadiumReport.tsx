@@ -37,7 +37,7 @@ export default function NyangitiVanadiumReport() {
         <div className="page-hero__scrim" />
         <div className="page-hero__content">
           <div>
-            <Link to="/operations#portfolio" className="report-backlink">
+            <Link to="/operations/#portfolio" className="report-backlink">
               ← Back to Operations
             </Link>
           </div>
@@ -140,7 +140,7 @@ export default function NyangitiVanadiumReport() {
           <Reveal>
             <p className="eyebrow">Conclusion</p>
             <p className="lede">{conclusion}</p>
-            <Link to="/operations#portfolio" className="btn btn--outline">
+            <Link to="/operations/#portfolio" className="btn btn--outline btn--back">
               ← Back to Operations
             </Link>
           </Reveal>

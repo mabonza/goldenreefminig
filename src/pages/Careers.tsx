@@ -44,9 +44,7 @@ export default function Careers() {
         imageFocalPoint="center 15%"
       />
 
-      <div className="container">
-        <SectionNav items={SECTION_NAV_ITEMS} />
-      </div>
+      <SectionNav items={SECTION_NAV_ITEMS} />
 
       <section className="section--tight section--pb-tight">
         <div className="container">
@@ -145,7 +143,7 @@ export default function Careers() {
               We advertise open roles on this website and via media registered with statutory
               bodies. For general career enquiries, use our contact form.
             </p>
-            <Link to="/contact?interest=careers" className="btn btn--primary">
+            <Link to="/contact/?interest=careers" className="btn btn--primary">
               Make a Careers Enquiry
             </Link>
           </Reveal>

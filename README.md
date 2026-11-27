@@ -37,6 +37,11 @@ This is a client-rendered single-page app using `react-router-dom`'s `BrowserRou
 any of the above URLs directly must be served `index.html` by the host. The Vite dev server and
 `vite preview` already do this. If you deploy the `dist/` output to a static host, make sure it
 rewrites unknown paths to `index.html`:
+- `npm run build` also copies `index.html` into a folder for every route (`dist/operations/index.html`,
+  `dist/operations/ruia-mine-h1-2026/index.html`, …; routes are read from `src/App.tsx`). Every page URL
+  is then a real file, so refreshes work even where the host can't rewrite URLs — e.g. Cloudways, where
+  nginx serves the files directly. Upload the **whole** `dist/` contents, including these folders and
+  the hidden `.htaccess`.
 - `public/_redirects` (`/* /index.html 200`) is included for Netlify-style hosts.
 - `public/.htaccess` is included for Apache-based hosts (e.g. Cloudways' PHP/Custom app stack) —
   it rewrites any path that isn't a real file or directory back to `index.html`.

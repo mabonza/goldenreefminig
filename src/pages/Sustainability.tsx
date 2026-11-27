@@ -31,9 +31,7 @@ export default function Sustainability() {
         imageIsFinal
       />
 
-      <div className="container">
-        <SectionNav items={SECTION_NAV_ITEMS} />
-      </div>
+      <SectionNav items={SECTION_NAV_ITEMS} />
 
       <section className="section">
         <div className="container">
@@ -61,7 +59,7 @@ export default function Sustainability() {
               stewardship across our operations and projects — covering energy and carbon
               management, water management, tailings management and mine closure planning.
             </p>
-            <Link to="/who-we-are#acting-on-climate-change" className="btn btn--outline">
+            <Link to="/who-we-are/#acting-on-climate-change" className="btn btn--outline">
               Read Our Full Climate Commitment
             </Link>
           </Reveal>
@@ -72,7 +70,7 @@ export default function Sustainability() {
               We show our gratitude for the resources around us by rehabilitating the environment
               through tree-planting initiatives and land reclamation at our sites.
             </p>
-            <Link to="/who-we-are#helping-nature-return" className="btn btn--outline">
+            <Link to="/who-we-are/#helping-nature-return" className="btn btn--outline">
               Read Our Full Nature Commitment
             </Link>
           </Reveal>
@@ -104,7 +102,7 @@ export default function Sustainability() {
             </Reveal>
           ))}
           <Reveal delay={160}>
-            <Link to="/suppliers" className="btn btn--outline">
+            <Link to="/suppliers/" className="btn btn--outline">
               Our Supplier &amp; Procurement Standards
             </Link>
           </Reveal>

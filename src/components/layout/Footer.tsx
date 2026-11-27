@@ -68,16 +68,16 @@ export default function Footer() {
             <h4>Enquiries</h4>
             <ul>
               <li>
-                <Link to="/contact?interest=investment">Investor enquiries</Link>
+                <Link to="/contact/?interest=investment">Investor enquiries</Link>
               </li>
               <li>
-                <Link to="/contact?interest=careers">Careers enquiries</Link>
+                <Link to="/contact/?interest=careers">Careers enquiries</Link>
               </li>
               <li>
-                <Link to="/contact?interest=suppliers">Supplier enquiries</Link>
+                <Link to="/contact/?interest=suppliers">Supplier enquiries</Link>
               </li>
               <li>
-                <Link to="/contact?interest=media">Media enquiries</Link>
+                <Link to="/contact/?interest=media">Media enquiries</Link>
               </li>
             </ul>
           </div>
@@ -86,7 +86,7 @@ export default function Footer() {
             <h4>Contact</h4>
             <ul>
               <li>
-                <Link to="/contact">General enquiry form</Link>
+                <Link to="/contact/">General enquiry form</Link>
               </li>
               <li>
                 <a href="https://maps.google.com/?q=-17.745758,31.034504" target="_blank" rel="noopener noreferrer">

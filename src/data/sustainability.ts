@@ -65,7 +65,7 @@ export const sustainabilitySections: ContentSection[] = [
     heading: "Building a Better Zimbabwe",
     body:
       "We are determined to contribute to the Government's target of building a US$12 billion " +
-      "mining industry by 2023, in pursuit of the national vision of transforming Zimbabwe into " +
+      "mining industry by 2030, in pursuit of the national vision of transforming Zimbabwe into " +
       "an upper-middle-income society by 2030. We are currently raising the necessary funding to " +
       "enable us to optimise our operations and, more importantly, contribute to the country's " +
       "economic development.",

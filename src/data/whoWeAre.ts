@@ -1,10 +1,12 @@
 import type { ContentSection } from "./types";
 
 export const ourBusinessParagraphs: string[] = [
-  "Golden Reef Mining (GRM) is a minerals exploration and mining company domiciled in Zimbabwe. " +
-    "Established and incorporated in 2007, we operate a diversified mineral portfolio strategically " +
-    "located in three of the southern African country's ten provinces, namely Mashonaland Central, " +
-    "Masvingo and the Midlands.",
+  "Golden Reef Mining (GRM) is a Zimbabwe-based private limited minerals exploration and mining " +
+    "company with a diversified mineral portfolio. Established and incorporated in 2007, the " +
+    "company is in the business of mining and exploration of selected mineral deposits. We have " +
+    "strategically secured mineral rights within Zimbabwe associated with known mineralisation, " +
+    "where potential remains for resource extensions — areas in which significant grassroots " +
+    "exploration was undertaken by previous mineral resource companies.",
   "Our formation was motivated by the desire to unlock value from Zimbabwe's vast mineral wealth, " +
     "create employment for particularly the youth, and sustainably contribute to the growth of the " +
     "country's economy.",
@@ -19,17 +21,19 @@ export const vision = "Aspire to be a world leader in the mining and exploration
 
 export const mission =
   "We are committed to building a diversified mining business that continuously creates and " +
-  "grows shareholder and stakeholder value through the sustainable exploitation of mineral " +
+  "grows shareholder and stakeholder value through sustainable exploitation of mineral " +
   "resources.";
 
 export const values: string[] = [
   "Professionalism, Integrity and Respect",
   "Reward Creativity and Innovation Development",
-  "Demonstrate Leadership in Safety & Sustainable Development",
-  "Commitment to Continuously Improve and Do Better",
-  "Develop Our People in Pursuit of Excellence",
+  "Demonstrate Leadership in Sustainable Development",
+  "Commitment to Continuously Improve",
+  "Develop our People in Pursuit of Excellence",
   "Teamwork",
 ];
+
+export const ethicsIntro = "In everything we do, we will always:";
 
 export const ethics: string[] = [
   "Be honest",
@@ -39,7 +43,7 @@ export const ethics: string[] = [
   "Avoid conflict of interest",
   "Be neither corrupt nor negligent",
   "Act with competence and diligence",
-  "Consider the Zimbabwean laws and regulations",
+  "Consider laws and regulations where we operate",
 ];
 
 export const whoWeAreSections: ContentSection[] = [

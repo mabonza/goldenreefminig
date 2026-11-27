@@ -266,9 +266,11 @@ export default function Contact() {
                   </dd>
                 </div>
                 <div>
-                  <dt>Landline / mobile</dt>
+                  <dt>Telephone</dt>
                   <dd>
-                    <a href="tel:+2638677000692">0867 700 0692</a>
+                    <a href="tel:+2638677000692">+263 8677 000 692</a>
+                    <br />
+                    <a href="tel:+2638677102418">+263 8677 102 418</a>
                   </dd>
                 </div>
                 <div>

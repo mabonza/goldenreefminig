@@ -48,7 +48,7 @@ export default function RuiaMineReport() {
         <div className="page-hero__scrim" />
         <div className="page-hero__content">
           <div>
-            <Link to="/operations#portfolio" className="report-backlink">
+            <Link to="/operations/#portfolio" className="report-backlink">
               ← Back to Operations
             </Link>
           </div>
@@ -482,7 +482,7 @@ export default function RuiaMineReport() {
             <p className="eyebrow">Questions &amp; Discussion</p>
             <h2>{reportMeta.preparedBy}</h2>
             <p className="lede">Golden Reef Mining (Pvt) Ltd · {reportMeta.confidential}</p>
-            <Link to="/operations#portfolio" className="btn btn--outline">
+            <Link to="/operations/#portfolio" className="btn btn--outline btn--back">
               ← Back to Operations
             </Link>
           </Reveal>
